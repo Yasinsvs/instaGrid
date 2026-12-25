@@ -1,0 +1,6 @@
+{
+  "name": "InstaGrid Studio - Instagram Izgara & Mozaik Afiş Bölücü",
+  "description": "Büyük görsellerinizi 1080x1350 px ve 1080x1080 px Instagram ızgara afişlerine bölün, profil fotoğrafı (320x320 & 1080x1080) ve öne çıkarılanlar (1080x1920) kapaklarını tasarlayın.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
